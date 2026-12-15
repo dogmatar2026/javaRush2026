@@ -7,6 +7,6 @@ public class Main {
         Printable doc = new Document("Привет из record-класса!");
 
         // Демонстрация работы: печать содержимого документа
-        doc.print();
+        ((Document) doc).print();
     }
 }
