@@ -1,7 +1,6 @@
 package level26.task05;
 
-import java.util.TreeMap;
-import java.util.Map;
+import java.util.*;
 
 public class Main {
     public static void main(String[] args) {
@@ -21,6 +20,21 @@ public class Main {
         for (Map.Entry entry: map2.entrySet()){
             System.out.println(String.format("Фрукт: %s, Количество: %s", entry.getKey(), entry.getValue()));
         }
+
+        Set<String> treeSet = new TreeSet<>();
+        treeSet.add("Борис");
+        treeSet.add("Алексей");
+        treeSet.add("Виктор");
+        for (String s: treeSet){
+            System.out.println(s);
+        }
+        List<String> list = Arrays.asList("яблоко", "груша", "яблоко", "слива", "груша");
+
+        Set<String> set = new LinkedHashSet<>(list);
+        for (String s: set){
+            System.out.println(s);
+        }
+
 
     }
 }
